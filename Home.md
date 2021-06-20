@@ -2,6 +2,8 @@
 
 ## Usage
 
+Melody has 28 different commands -
+
 | Command | Description | Usage | Aliases
 | --- | --- | --- | --- |
 | help | Show important information and short guide | `help` | -
