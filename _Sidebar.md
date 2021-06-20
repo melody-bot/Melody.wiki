@@ -1,9 +1,9 @@
 ## Guides
 
-[Usage](../1.-Usage)
+* [Usage](../Usage)
 
-[Permissions](../2.-Permssions)
+* [Permissions](../Permssions)
 
-[For Developers](../3.-Developers)
+* [For Developers](../For-Developers)
 
 Copyright © Melody 2021
