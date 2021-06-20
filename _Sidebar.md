@@ -1,5 +1,9 @@
-![Melody Gif](https://user-images.githubusercontent.com/68998452/122642127-76fa2700-d126-11eb-8b27-f5e3af9e8c65.gif)
+## Guides
 
-[Invite](https://top.gg/bot/809283972513267752/invite)    |    [Vote](https://top.gg/bot/809283972513267752/vote)    |    [About Us](https://melody.pages.dev/)
+[Usage](../1.-Usage)
+
+[Permissions](../2.-Permssions)
+
+[For Developers](../3.-Developers)
 
 Copyright © Melody 2021
