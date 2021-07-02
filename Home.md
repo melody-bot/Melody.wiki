@@ -34,6 +34,7 @@ Melody has 28 different commands -
 | avatar | See someone's avatar | `avatar <user> (optional)` | `av`
 | about | About Melody | `about` | `info`
 | vote | Vote for Melody on top.gg | `vote` | -
+| history | View previously played songs | `history <personal> (optional)` | -
 
 ## Note:
 * The default prefix `.` must be attached to command for it to run unless you have set a server prefix.
