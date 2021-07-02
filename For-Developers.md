@@ -7,7 +7,7 @@
 * Prefixes and songs history are stored in a [MongoDB](https://www.mongodb.com/) cluster. 
 
 ## Setup
-* You can use your own (self-hosted) [MongoDB](https://www.mongodb.com/) or [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/) and [Lavalink](https://github.com/freyacodes/Lavalink/) server to deploy your fork.
+* You can use your own (self-hosted) [MongoDB](https://www.mongodb.com/) or use [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/) and a [Lavalink](https://github.com/freyacodes/Lavalink/) server to deploy your fork.
 * If you wish to develop (and contribute) on our infrastructure, feel free to [contact us](mailto:support@melody-bot.tech).
 * We use [docker swarm](https://docs.docker.com/engine/swarm/) to deploy lavalink nodes in containers and use [pm2-runtime](https://pm2.keymetrics.io/) for running the bot with metrics.
 * Edit the config.js file to configure settings for your fork of the bot. An example config is provided [here](../blob/main/example.config.js).
