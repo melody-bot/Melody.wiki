@@ -2,7 +2,7 @@
 
 ## Usage
 
-Melody has 28 different commands -
+Melody has 29 different commands -
 
 | Command | Description | Usage | Aliases
 | --- | --- | --- | --- |
