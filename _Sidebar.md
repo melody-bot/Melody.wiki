@@ -1,9 +1,12 @@
 ## Guides
 
-* [Usage](https://github.com/melody-bot/Melody/wiki)
+* Usage
+  * [Commands](https://github.com/melody-bot/Melody/wiki)
+  * [Permissions](https://github.com/melody-bot/Melody/wiki/Permissions)
 
-* [Permissions](https://github.com/melody-bot/Melody/wiki/Permissions)
-
-* [For Developers](https://github.com/melody-bot/Melody/wiki/For-Developers)
+* For Developers
+  * [Understanding The Code](https://github.com/melody-bot/Melody/wiki/Code-Structure)
+  * [Self-Hosting](https://github.com/melody-bot/Melody/wiki/For-Developers)
+  * [Troubleshooting](https://github.com/melody-bot/Melody/wiki/Troubleshooting)
 
 ###### Copyright © Melody 2021
