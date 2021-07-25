@@ -45,3 +45,5 @@ These events are emitted from the Discord.js EventEmitter. The functions for spe
 3. **GuildCreate**: Registers slash commands for the guild and sends a friendly greetings message in a random text channel.
 
 4. **voiceStateUpdate**: Checks if the bot is alone in the voice channel after the update. Pauses the music if it's the case. Resumes back when a user joins the channel.
+
+##### If you need any help in contributing you can talk to us on [Discord](https://discord.gg/QfZdQynYbg) or email us at [support@melody-bot.tech](mailto:support@melody-bot.tech)
