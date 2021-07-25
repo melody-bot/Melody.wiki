@@ -40,7 +40,7 @@ These events are emitted from the Discord.js EventEmitter. The functions for spe
 
 1. **ready**: The bot initialises the client.Manager (erala.js Manager for playing music) and sets async function to update the status message of the bot from the given array of statuses.
 
-2. **message**: This is the most important event to run commands. The client runs an async function on the message event (specified in the `message.js` file in the events directory). The function checks if the message is from a valid user and contains the bot's prefix. It then gets the command from the `client.commands` map, and creates an array of arguments after the command. After a few more checks for permissions, it runs the command from the `run` parameter (which is an async function as specified in the Commands section) of the command object with the `client`, `message`, and `args` parameters.
+2. **message**: This is the most important event to run commands. The client runs an async function on the message event (specified in the `message.js` file in the events directory). The function checks if the message is from a valid user and contains the bot's prefix. It then gets the command from the `client.commands` map, and creates an array of arguments after the command. After a few more checks for permissions, it runs the command from the `run` parameter (which is an async function as specified in the [Commands](#commands) section) of the command object with the `client`, `message`, and `args` parameters.
 
 3. **GuildCreate**: Registers slash commands for the guild and sends a friendly greetings message in a random text channel.
 
