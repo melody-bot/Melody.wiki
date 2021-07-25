@@ -2,7 +2,7 @@
 
 Melody uses [Discord.js](https://discord.js.org/) API wrapper for interacting with the Discord API. The source code is located in the [./src/](https://github.com/melody-bot/Melody/tree/main/src) directory of the repository.
 
-## Extending Discord.js [Client] CLass(https://discord.js.org/#/docs/main/stable/class/Client)
+## Extending [Discord.js Client Class](https://discord.js.org/#/docs/main/stable/class/Client)
 
 * The `Melody` class in [melodyClient.js](https://github.com/melody-bot/Melody/blob/main/src/melodyClient.js) file extends the default [Discord.js Client](https://discord.js.org/#/docs/main/stable/class/Client) class to add additional bot specific functionality like commands, database connections, config etc. 
 * The commands are stored as key-value pairs in JavaScript `Map()` object, and the values are accessed from the respective commands js files in the commands directories (.i.e., `src/dev-cmds/`, `src/fun-cmds/`, `src/misc-cmds/` and `src/music-cmds/`). 
