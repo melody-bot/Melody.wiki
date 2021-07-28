@@ -2,7 +2,7 @@
 
 ## Usage
 
-Melody has 29 different commands -
+Melody has 30 different commands -
 
 | Command | Description | Usage | Aliases
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Melody has 29 different commands -
 | about | About Melody | `about` | `info`
 | vote | Vote for Melody on top.gg | `vote` | -
 | history | View previously played songs | `history <personal> (optional)` | -
+| collection | View, manage and play your collections | `collection <options>/<collection name> <options>`
 
 ## Note:
 * The default prefix `.` must be attached to command for it to run unless you have set a server prefix.
