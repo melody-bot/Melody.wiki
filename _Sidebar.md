@@ -2,7 +2,7 @@
 
 * Usage
   * [Commands](https://github.com/melody-bot/Melody/wiki)
-  * [Song Collection[(https://github.com/melody-bot/Melody/wiki/Song-Collections)
+  * [Song Collection](https://github.com/melody-bot/Melody/wiki/Song-Collections)
   * [Permissions](https://github.com/melody-bot/Melody/wiki/Permissions)
 
 * For Developers
