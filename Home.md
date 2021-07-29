@@ -38,6 +38,7 @@ Melody has 30 different commands -
 | collection | View, manage and play your collections | `collection <options>/<collection name> <options>`
 
 ## Note:
+* Collections is a relatively unique feature in terms of a discord music bot. To learn how to use Melody's collection feature refer this [page](https://github.com/melody-bot/Melody/wiki/Collections)
 * The default prefix `.` must be attached to command for it to run unless you have set a server prefix.
 * Melody also responds to commands by mentioning it, in case the current prefix does not work.
 * Podcasts are not supported.
