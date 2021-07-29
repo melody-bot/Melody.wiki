@@ -6,7 +6,7 @@ Melody uses [Discord.js](https://discord.js.org/) API wrapper for interacting wi
 
 * The `Melody` class in [melodyClient.js](https://github.com/melody-bot/Melody/blob/main/src/melodyClient.js) file extends the default [Discord.js Client](https://discord.js.org/#/docs/main/stable/class/Client) class to add additional bot specific functionality like commands, database connections, config etc. 
 * The commands are stored as key-value pairs in JavaScript `Collection()` object, and the values are accessed from the respective commands js files in the commands directories (.i.e., `src/dev-cmds/`, `src/fun-cmds/`, `src/misc-cmds/` and `src/music-cmds/`). 
-* The client also loads additional methods (like progressbar) from the `src/utils/` directory.
+* The client also imports additional methods (like progressbar) from the `src/utils/` directory.
 
 ## Commands
 The values of commands (in the key-value pairs) are accessed from their respective command directories (as mentioned above). The JavaScript Collection is created in the `LoadCommands()` method of the Melody class. Each command is a JavaScript Object with the following parameters: 
