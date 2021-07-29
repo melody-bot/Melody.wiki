@@ -1,4 +1,4 @@
-## Song Collections
+# Collections
 - Now onwards you can save songs and playlists to one melody song collection. 
 - Every user can have 5 personal collections with 50 songs at max.
 - Every guild can have 2 guild collections with 50 songs at max.
