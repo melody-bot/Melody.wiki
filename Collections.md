@@ -62,7 +62,7 @@ Collection specific commands can be used by `.collection <collection name>` comm
 
 ### Deleting Songs:
 * `.collection <collection name> delete <serial number>` deletes the item with that index. 
-* You can use the list command to view the index of your items
+* You can use the [list](https://github.com/melody-bot/Melody/wiki/Collections#viewing-songs) command to view the index of your items
 * Deleted items are not recoverable, use the command wisely.
 
 #### Examples:
